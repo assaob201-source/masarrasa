@@ -1,9 +1,0 @@
-(function(){var loadHandler=window['sl_{45A9D017-7607-4E66-AB89-34096C35E868}'];loadHandler&&loadHandler(18, '<div id="spr0_163668a4"><div id="spr1_163668a4" class="kern slide"><img id="img4_163668a4" src="data/img92.png" width="1280px" height="720px" alt="" style="left:0px;top:0px;"/></div><div id="spr2_163668a4" class="kern slide"><div id="spr3_163668a4" style="top:73.739px;"><img id="img0_163668a4" src="data/img73.png" width="1280.25" height="37.5" alt="صورة تحتوي على نص, لقطة شاشة, رسوم متحركة\
-\
-قد يكون المحتوى الذي تم إنشاؤه بواسطة الذكاء الاصطناعي غير صحيح." style="left:-0.094px;top:0.025px;"/></div><div id="spr4_163668a4" style="left:156.409px;top:-0px;"><a id="hl0_163668a4" href="#" onclick="document.getElementById(\'coreSpr_372626156\').getCore().processTriggerEffect(this);document.getElementById(\'coreSpr_372626156\').getCore().gotoSlide(1, this);return false;"><img id="img1_163668a4" src="data/img75.png" width="298.5" height="111" alt="صورة تحتوي على الظلام, جرم فلكي, أسود, حدث فلكي\
-\
-قد يكون المحتوى الذي تم إنشاؤه بواسطة الذكاء الاصطناعي غير صحيح." style="left:0.1px;top:0.114px;"/></a></div><div id="spr5_163668a4" style="left:482.864px;"><img id="img2_163668a4" src="data/img74.png" width="285.75" height="100.5" alt="صورة تحتوي على الظلام, جرم فلكي, أسود, حدث فلكي\
-\
-قد يكون المحتوى الذي تم إنشاؤه بواسطة الذكاء الاصطناعي غير صحيح." style="left:-0.098px;top:-0.122px;"/></div><div id="spr6_163668a4" style="left:835.98px;top:1.083px;"><img id="img3_163668a4" src="data/img74.png" width="285.75" height="100.5" alt="صورة تحتوي على الظلام, جرم فلكي, أسود, حدث فلكي\
-\
-قد يكون المحتوى الذي تم إنشاؤه بواسطة الذكاء الاصطناعي غير صحيح." style="left:-0.098px;top:-0.122px;"/></div><div id="svg0_163668a4" style="left:113.778px;top:318.048px;"><svg width="1053" height="84" viewBox="0 0 1053 84"><path fill="#ffffff" d="M0,0 h1052.444 v83.904 h-1052.444 Z"/></svg></div></div></div>', '{"s":[]}');})();
